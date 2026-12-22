@@ -1,0 +1,39 @@
+name: Bug report
+description: Report something that broke or behaved unexpectedly in HSGrim.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe what went wrong and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open HSGrim...
+        2. Click...
+  - type: input
+    id: hsgrim-version
+    attributes:
+      label: HSGrim version
+      placeholder: "e.g. 0.1.0 (build 3)"
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version and chip
+      placeholder: "e.g. macOS 15.2, M3"
+  - type: input
+    id: hs-version
+    attributes:
+      label: Hearthstone version (if relevant)
+      placeholder: "e.g. 37.2.2"
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Reader details or Power.log excerpt (optional)
+      description: Paste output from the Reader menu's "Copy Details" button or relevant lines from Settings -> Log tracking -> Power.log.
+      render: text

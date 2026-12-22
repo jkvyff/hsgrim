@@ -1,0 +1,11 @@
+name: Beta feedback or feature idea
+description: Suggest an improvement or share general beta feedback.
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Feedback
+      description: What would make HSGrim more useful for you?
+    validations:
+      required: true
